@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://leviathanable.github.io/red-life-save-editor/sitemap.xml
