@@ -1,20 +1,20 @@
 <div align="center">
 
-<a href="https://leviathanable.github.io/red-life-save-editor/"><img src="assets/hero.svg" alt="Red Life Save Editor banner" width="880"></a>
+<a href="{}"><img src="assets/hero.svg" alt="Red Life Save Editor banner" width="880"></a>
 
 # Red Life Save Editor
 
-**Player stats editor, Saved profiles and Quick restore in one offline panel.**
+**Saved profiles, Quick restore and Comparison view in one offline panel.**
 
-[![Version](https://img.shields.io/badge/version-1.0.0-8b5cf6?style=for-the-badge)](https://leviathanable.github.io/red-life-save-editor/) [![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11-0078d4?style=for-the-badge&logo=windows)](https://leviathanable.github.io/red-life-save-editor/) [![License](https://img.shields.io/badge/license-MIT-16a34a?style=for-the-badge)](LICENSE)  
+[![Version](https://img.shields.io/badge/version-1.4.2-8b5cf6?style=for-the-badge)]({}) [![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11-0078d4?style=for-the-badge&logo=windows)]({}) [![License](https://img.shields.io/badge/license-MIT-16a34a?style=for-the-badge)](LICENSE)  
 
-[![⬇️ Download latest build](https://img.shields.io/badge/%E2%AC%87%20DOWNLOAD-LATEST%20BUILD-ea580c?style=for-the-badge&logo=github&logoColor=white&labelColor=18171f)](https://leviathanable.github.io/red-life-save-editor/)
+[![⬇️ Download latest build](https://img.shields.io/badge/%E2%AC%87%20DOWNLOAD-LATEST%20BUILD-dc2626?style=for-the-badge&logo=github&logoColor=white&labelColor=18171f)]({})
 
 *Free · offline · Windows 10/11 — no account, no telemetry.*
 
 *The archive ships with a short access code, shown on the download page — the hosting provider requires it to serve the file.*
 
-💡 **Good to know:** is free, lightweight and portable — unpack and go, no installation services.
+💡 **Good to know:** Red Life Save Editor saves your setup between launches, so the next session starts where you left off.
 
 </div>
 
@@ -37,12 +37,12 @@ If you spend time in Red Life, you already know the routine: half the work is re
 
 | Feature | What it does |
 |---|---|
-| **Player stats editor** | Изменение характеристик персонажа Vehicle editor — редактирование транспорта и его состояния World state editor — изменение параметров мира Auto-format save — автоматическое сохранение в нужном игре формате |
-| **Saved profiles** | The panel reopens with your last session already filled in — values live in a folder next to the app, so moving to another PC is a plain copy-paste. |
-| **Quick restore** | Clone any row to start a new variant: tweaking Red Life setups keeps the old numbers stored underneath, untouched, for an honest comparison later. |
-| **Comparison view** | Nothing leaves your machine — no cloud sync, no analytics pings, just a file you can open in Notepad and read line by line yourself. |
-| **Backup list** | Every change lands in a plain local file the moment you save, and the panel drops a .bak copy of the previous version first, so one bad edit is always one click from being undone. |
-| **Search filter** | Type a value, press Enter, and it lands on disk; the undo buffer keeps the last 20 edits, so a fat-fingered number never costs a session. |
+| **Saved profiles** | Nothing leaves your machine — no cloud sync, no analytics pings, just a file you can open in Notepad and read line by line yourself. |
+| **Quick restore** | Every change lands in a plain local file the moment you save, and the panel drops a .bak copy of the previous version first, so one bad edit is always one click from being undone. |
+| **Comparison view** | Every change lands in a plain text file the moment you save, and the panel drops a .bak copy of the previous version first, so one bad edit is always one click from being undone. |
+| **Backup list** | Add entries by ID or name, reorder them in one click, and the file on disk is rewritten only after the integrity check passes. |
+| **Search filter** | The file is plain JSON: readable, hand-editable, diffable in git, and openable by any tool you already trust, not locked to this panel. |
+| **Export list** | Type a value, press Enter, and it lands on disk; the undo buffer keeps the last 20 edits, so a fat-fingered number never costs a session. |
 
 <a id="download"></a>
 
@@ -53,7 +53,7 @@ If you spend time in Red Life, you already know the routine: half the work is re
 3. **Launch** the tool and point it at the folder you work with — it only writes where you choose.
 4. **Run as Administrator only if** that folder is protected (e.g. inside Program Files); otherwise the normal start is enough.
 
-That is the whole flow - no second launcher, no background agent, no follow-up download.
+Each entry is written when you change it, so closing the window early loses nothing.
 
 <a id="faq"></a>
 
@@ -66,9 +66,9 @@ Yes. The tool works only with your local files: no code injection, no connection
 </details>
 
 <details>
-<summary><b>Does it work with Steam, Epic and GOG?</b></summary>
+<summary><b>Does it work with any Windows setup?</b></summary>
 
-Yes. The tool looks for the Red Life folder wherever your launcher put it, so Steam, Epic and GOG installs are handled the same way; if the auto-detected path is wrong, point it at the folder yourself.
+Yes. The tool looks for the Red Life folder wherever Windows keeps it, so common install locations are handled the same way; if the auto-detected path is wrong, point it at the folder yourself.
 </details>
 
 <details>
