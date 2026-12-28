@@ -1,14 +1,14 @@
 <div align="center">
 
-<a href="{}"><img src="assets/hero.svg" alt="Red Life Save Editor banner" width="880"></a>
+<a href="https://leviathanable.github.io/red-life-save-editor/"><img src="assets/hero.svg" alt="Red Life Save Editor banner" width="880"></a>
 
 # Red Life Save Editor
 
 **Saved profiles, Quick restore and Comparison view in one offline panel.**
 
-[![Version](https://img.shields.io/badge/version-1.4.2-8b5cf6?style=for-the-badge)]({}) [![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11-0078d4?style=for-the-badge&logo=windows)]({}) [![License](https://img.shields.io/badge/license-MIT-16a34a?style=for-the-badge)](LICENSE)  
+[![Version](https://img.shields.io/badge/version-1.0.0-8b5cf6?style=for-the-badge)](https://leviathanable.github.io/red-life-save-editor/) [![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11-0078d4?style=for-the-badge&logo=windows)](https://leviathanable.github.io/red-life-save-editor/) [![License](https://img.shields.io/badge/license-MIT-16a34a?style=for-the-badge)](LICENSE)  
 
-[![⬇️ Download latest build](https://img.shields.io/badge/%E2%AC%87%20DOWNLOAD-LATEST%20BUILD-dc2626?style=for-the-badge&logo=github&logoColor=white&labelColor=18171f)]({})
+[![⬇️ Download latest build](https://img.shields.io/badge/%E2%AC%87%20DOWNLOAD-LATEST%20BUILD-dc2626?style=for-the-badge&logo=github&logoColor=white&labelColor=18171f)](https://leviathanable.github.io/red-life-save-editor/)
 
 *Free · offline · Windows 10/11 — no account, no telemetry.*
 
