@@ -37,12 +37,12 @@ If you spend time in Red Life, you already know the routine: half the work is re
 
 | Feature | What it does |
 |---|---|
-| **Saved profiles** | Nothing leaves your machine — no cloud sync, no analytics pings, just a file you can open in Notepad and read line by line yourself. |
-| **Quick restore** | Every change lands in a plain local file the moment you save, and the panel drops a .bak copy of the previous version first, so one bad edit is always one click from being undone. |
-| **Comparison view** | Every change lands in a plain text file the moment you save, and the panel drops a .bak copy of the previous version first, so one bad edit is always one click from being undone. |
-| **Backup list** | Add entries by ID or name, reorder them in one click, and the file on disk is rewritten only after the integrity check passes. |
-| **Search filter** | The file is plain JSON: readable, hand-editable, diffable in git, and openable by any tool you already trust, not locked to this panel. |
-| **Export list** | Type a value, press Enter, and it lands on disk; the undo buffer keeps the last 20 edits, so a fat-fingered number never costs a session. |
+| **Saved profiles** | Keep every stat row you edit in one list with a short note per line |
+| **Quick restore** | Bring back any saved snapshot in one click |
+| **Comparison view** | Place two save versions side by side and spot the differences |
+| **Backup list** | Keep .bak copies of SaveFile.es3 before each edit |
+| **Search filter** | Find any stat or item by name across the decoded save |
+| **Export list** | Dump the decoded table to CSV or JSON for reference |
 
 <a id="download"></a>
 
