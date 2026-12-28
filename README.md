@@ -4,7 +4,7 @@
 
 # Red Life Save Editor
 
-**Saved profiles, Quick restore and Comparison view in one offline panel.**
+**Player stats editor, Vehicle editor and World state tools in one offline panel.**
 
 [![Version](https://img.shields.io/badge/version-1.0.0-8b5cf6?style=for-the-badge)](https://leviathanable.github.io/red-life-save-editor/) [![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11-0078d4?style=for-the-badge&logo=windows)](https://leviathanable.github.io/red-life-save-editor/) [![License](https://img.shields.io/badge/license-MIT-16a34a?style=for-the-badge)](LICENSE)  
 
@@ -37,12 +37,12 @@ If you spend time in Red Life, you already know the routine: half the work is re
 
 | Feature | What it does |
 |---|---|
-| **Saved profiles** | Keep every stat row you edit in one list with a short note per line |
-| **Quick restore** | Bring back any saved snapshot in one click |
-| **Comparison view** | Place two save versions side by side and spot the differences |
-| **Backup list** | Keep .bak copies of SaveFile.es3 before each edit |
+| **Player stats editor** | Change every character stat and keep every row editable later |
+| **Vehicle editor** | Edit vehicles and their condition without breaking the save |
+| **World state tools** | Adjust world values with a plain table and quick restore |
 | **Search filter** | Find any stat or item by name across the decoded save |
-| **Export list** | Dump the decoded table to CSV or JSON for reference |
+| **Export list** | Dump the decoded table to CSV or JSON for a backup |
+| **Backup list** | Keep .bak copies next to the decoded file before each write |
 
 <a id="download"></a>
 
