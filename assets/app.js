@@ -10,6 +10,10 @@
   window.addEventListener("scroll", onScroll, { passive: true });
 
   var revealItems = document.querySelectorAll(".reveal");
+  // Failsafe: everything becomes visible after 1.6s even if the observer
+  // never fires (headless previews, odd scroll containers, old browsers).
+  var revealAll = function () { revealItems.forEach(function (item) { item.classList.add("in"); }); };
+  setTimeout(revealAll, 1600);
   if (!reduce && "IntersectionObserver" in window) {
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
@@ -21,7 +25,7 @@
     }, { rootMargin: "0px 0px -8% 0px", threshold: 0.08 });
     revealItems.forEach(function (item) { io.observe(item); });
   } else {
-    revealItems.forEach(function (item) { item.classList.add("in"); });
+    revealAll();
   }
 
   var copyBtn = document.getElementById("copyPw");
